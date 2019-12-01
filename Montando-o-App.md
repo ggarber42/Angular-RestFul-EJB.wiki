@@ -6,7 +6,11 @@ Na **linha de comando**:
 
 ### Importando o HttpClientModule
 
+No arquivo `src/app/app.modules.ts`
+
 No topo do arquivo adicione `import {HttpClientModule} from '@angular/common/http';` e no `@NgModule` adicione `HttpClientModule` no imports:
+
+**app.module.ts**
 
 ```typescript
 
@@ -34,4 +38,17 @@ import { ListComponent } from './components/list/list.component';
 })
 export class AppModule { }
 ``` 
+### Criando o Service
 
+`ng g service/async`
+
+Em `src/app/services/async.service.ts`:
+
+*  Importe o HttpClient `import {HttpClient} from '@angular/common/http'`
+*  Na class AsyncService adicione ao constructor o HttpClient `constructor(private http:HttpClient)`
+*  Ainda nessa class crie o método **read** que vai fazer a requisição a **API** 
+```typescript
+read():Observable<any>{
+    return this.http.get<any>('http://localhost:8080/Crud/ws/v1/read');
+  }
+``` 
