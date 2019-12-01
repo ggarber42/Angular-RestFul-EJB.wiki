@@ -2,7 +2,7 @@ Na **linha de comando**:
 
 `ng generate component components/list` ou `ng g c components/list`
 
-em `src/app/components/list`:
+em `src/app/components/list/list.components.ts`:
 
 * Importe o AsyncService `import {AsyncService} from '../../services/async.service'`
 
@@ -10,7 +10,7 @@ em `src/app/components/list`:
 
 * Crie um vetor vazio chamado **elements** `elements = [];`
 
-* No `ngOnInit` chame o método `read()` definido no **asynce.service.ts** e adicione os elementos obtidos na requisição **GET** ao array **elements**:
+* No **ngOnInit** chame o método `read()` definido no **asynce.service.ts** e adicione os elementos obtidos na requisição **GET** ao array **elements**:
 
 ```typescript
   ngOnInit() {
@@ -49,7 +49,23 @@ export class ListComponent implements OnInit {
   }
 
 }
+```
+O `src/app/components/list/list.component.html` deverá ter a seguinte codificação:
 
+**list.component.html**
+
+```typescript
+
+<span *ngFor="let element of elements">{{ element }}</span>
 
 ```
+e em `src/app/app.component.html`:
 
+**app.component.html**
+
+```
+<div>
+    <app-list></app-list>
+</div>
+
+```
