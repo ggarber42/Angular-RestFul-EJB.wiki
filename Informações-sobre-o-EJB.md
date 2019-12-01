@@ -6,3 +6,4 @@ Nesse projeto foi utilizada a **IDE ECLIPSE**
 
 ### ÁRVORE DE PROJETOS
 
+![Imagem da árvore de projetos](https://github.com/ggarber42/Angular-RestFul-EJB/blob/master/images/2019-12-01_15h07_07.png)
