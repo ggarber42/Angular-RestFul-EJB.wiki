@@ -1,4 +1,4 @@
-O objetivo dessa wiki é como montar um app em **Angular**, então a parte sobre o **EJB** não será um guia. Mas sim uma apresentação do código com o qual o app irá ser integrado.
+O objetivo dessa wiki é como montar um app em **Angular**, então a parte sobre o **EJB** não será um guia. Mas sim uma apresentação do código com o qual o app irá ser **integrado**.
 
 ### IDE
 
