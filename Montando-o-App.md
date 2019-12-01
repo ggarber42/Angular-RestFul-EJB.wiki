@@ -46,7 +46,7 @@ Em `src/app/services/async.service.ts`:
 
 *  Importe o HttpClient `import {HttpClient} from '@angular/common/http'`
 *  Na class AsyncService adicione ao constructor o HttpClient `constructor(private http:HttpClient)`
-*  Ainda nessa class crie o método **read** do tipo **Observable** que vai fazer a requisição a **API**, a url 'http://localhost:8080/Crud/ws/v1/read' aparece no arquivo [Service.js](https://github.com/ggarber42/Angular-RestFul-EJB/wiki/Informa%C3%A7%C3%B5es-sobre-o-EJB)
+*  Ainda nessa class crie o método **read** do tipo **Observable** que vai fazer a requisição a **API**, a url de requisição é montada em [Service.js](https://github.com/ggarber42/Angular-RestFul-EJB/wiki/Informa%C3%A7%C3%B5es-sobre-o-EJB)
 
 ```typescript
 read():Observable<any>{
